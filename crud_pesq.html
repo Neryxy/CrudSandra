@@ -1,0 +1,144 @@
+<!DOCTYPE HTML>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8"/>
+    <title>Pesquisar Registros</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            background:linear-gradient(135deg,#1e3c72,#2a5298);
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:20px;
+        }
+
+        .card{
+            width:500px;
+            background:rgba(255,255,255,.12);
+            backdrop-filter:blur(12px);
+            padding:35px;
+            border-radius:20px;
+            box-shadow:0 8px 25px rgba(0,0,0,.3);
+            color:white;
+        }
+
+        h1{
+            text-align:center;
+            margin-bottom:15px;
+        }
+
+        hr{
+            border:none;
+            height:2px;
+            background:rgba(255,255,255,.3);
+            margin-bottom:25px;
+        }
+
+        label{
+            display:block;
+            margin-bottom:10px;
+            font-weight:bold;
+        }
+
+        input[type=text]{
+            width:100%;
+            padding:12px;
+            border:none;
+            border-radius:10px;
+            font-size:15px;
+            margin-bottom:20px;
+        }
+
+        input[type=text]:focus{
+            outline:none;
+            box-shadow:0 0 10px #00d4ff;
+        }
+
+        input[type=submit],
+        input[type=reset],
+        input[type=button]{
+            padding:12px 18px;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            color:white;
+            font-weight:bold;
+            transition:.3s;
+            margin-right:5px;
+        }
+
+        input[type=submit]{
+            background:#00c853;
+        }
+
+        input[type=reset]{
+            background:#ff9100;
+        }
+
+        input[type=button]{
+            background:#2979ff;
+        }
+
+        input[type=submit]:hover,
+        input[type=reset]:hover,
+        input[type=button]:hover{
+            transform:translateY(-3px);
+            opacity:.9;
+        }
+
+        @media(max-width:600px){
+            .card{
+                width:100%;
+            }
+
+            input[type=submit],
+            input[type=reset],
+            input[type=button]{
+                width:100%;
+                margin-top:8px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>🔎 Pesquisar Registros</h1>
+        <hr/>
+
+        <form name="form1" method="post" action="pesq.php">
+
+            <label for="txtnome">
+                Insira o todo ou parte do nome a pesquisar:
+            </label>
+
+            <input type="text"
+                   name="txtnome"
+                   id="txtnome"
+                   maxlength="40"
+                   placeholder="Digite um nome">
+
+            <input type="submit" value="Pesquisar">
+            <input type="reset" value="Limpar"
+                   onclick="document.getElementById('txtnome').focus()">
+            <input type="button" value="Menu"
+                   onclick="location.href='index.html'">
+
+        </form>
+
+    </div>
+
+</body>
+</html>

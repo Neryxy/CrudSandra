@@ -1,0 +1,121 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #1e3c72,
+        #2a5298
+    );
+}
+
+/* =========================
+   CAIXA PRINCIPAL
+========================= */
+.caixa_menu {
+    width: 500px;
+    padding: 40px;
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   MENU
+========================= */
+.menu_principal {
+    list-style: none;
+    text-align: center;
+}
+
+/* =========================
+   TÍTULO
+========================= */
+h1 {
+    margin-bottom: 30px;
+
+    color: #ffffff;
+    font-size: 2.5rem;
+    text-align: center;
+
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   ITENS
+========================= */
+.menu_principal li {
+    margin: 15px 0;
+}
+
+/* =========================
+   LINKS
+========================= */
+.menu_principal a {
+    display: block;
+    padding: 18px;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.menu_principal a h2 {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+/* =========================
+   HOVER
+========================= */
+.menu_principal a:hover {
+    color: #2a5298;
+
+    background: #ffffff;
+
+    transform: translateY(-4px) scale(1.03);
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+@media (max-width: 600px) {
+    .caixa_menu {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .menu_principal a h2 {
+        font-size: 1rem;
+    }
+}
